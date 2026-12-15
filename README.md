@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/karupanerura/Geo-Hex-V3-XS.svg?branch=master)](https://travis-ci.org/karupanerura/Geo-Hex-V3-XS)
+[![Actions Status](https://github.com/karupanerura/Geo-Hex-V3-XS/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Geo-Hex-V3-XS/actions)
 # NAME
 
 Geo::Hex::V3::XS - GeoHex implementation with XS. (c-geohex3 Perl5 binding.)

@@ -1,5 +1,5 @@
 name = "Geo-Hex-V3-XS"
-badges   = ["travis"]
+badges = ["github-actions/test.yml"]
 c_source = ["src"]
 license  = "mit"
 
